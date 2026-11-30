@@ -73,3 +73,16 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+
+# Other IDEs / editors
+.idea/
+.vscode/
+*.code-workspace
+*.slnx
+Plugins/**/Saved/*
+Plugins/**/DerivedDataCache/*
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
