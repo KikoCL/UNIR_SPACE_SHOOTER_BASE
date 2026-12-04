@@ -73,3 +73,13 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+
+# Unused large audio asset packs (kept locally only)
+Content/AbsoluteSpaceAndSciFi_VoltzSupreme/
+Content/Midnight_Mode_3/*
+!Content/Midnight_Mode_3/WAV/
+Content/Midnight_Mode_3/WAV/*
+!Content/Midnight_Mode_3/WAV/Loop/
+Content/Midnight_Mode_3/WAV/Loop/*
+!Content/Midnight_Mode_3/WAV/Loop/WAV_Type8B_loop.uasset
+!Content/Midnight_Mode_3/WAV/Loop/WAV_351_loop.uasset
